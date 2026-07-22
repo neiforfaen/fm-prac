@@ -1,0 +1,30 @@
+{
+  "name": "@frontend-mentor/default-components",
+  "version": "0.0.0",
+  "license": "MIT",
+  "sideEffects": false,
+  "exports": {
+    "./footer": {
+      "types": "./src/footer.tsx",
+      "import": "./dist/footer.mjs",
+      "require": "./dist/footer.js"
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "clean": "rm -rf .turbo node_modules dist"
+  },
+  "dependencies": {
+    "react": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.61",
+    "@types/react-dom": "^18.2.19",
+    "tsup": "^8.0.2",
+    "typescript": "5.8.3"
+  }
+}
